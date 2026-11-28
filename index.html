@@ -1,0 +1,696 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Femi Bakes | Conference Host, Event MC &amp; Moderator in Lagos</title>
+<meta name="description" content="Book Femi Bakes, a Lagos-based conference host, event MC, panel moderator and live interviewer. The Baked Experience brings guests, stories and audiences together.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Femi Bakes | The Baked Experience">
+<meta property="og:description" content="Conference hosting, event MC services, panel moderation and live interviews with Femi Bakes.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "The Baked Experience",
+  "serviceType": ["Conference hosting", "Event MC", "Panel moderation", "Live interviewing"],
+  "description": "Femi Bakes hosts live events, moderates panels and interviews guests, using storytelling, humour and audience participation to bring the programme together.",
+  "provider": {
+    "@type": "Person",
+    "name": "Femi Bakes",
+    "jobTitle": "Conference Host and Moderator",
+    "url": "https://femibakes.com/"
+  }
+}
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090b12;color:#fff;font-family:Arial,sans-serif}
+.hero{min-height:100svh;isolation:isolate;position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,5vw,80px);overflow:hidden}
+.stage-photo,.shade{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.stage-photo{left:0;width:100%;object-fit:cover;object-position:center}
+.shade{z-index:-1;background:linear-gradient(90deg,#07090ddd 0%,#07090dac 24%,#07090d48 58%,transparent 85%),linear-gradient(0deg,#060810d9,transparent 37%,transparent 77%,#06081095)}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:16px}
+header{padding-bottom:20px;border-bottom:1px solid #fff5e746}
+footer{padding-top:18px;border-top:1px solid #fff5e746}
+.brand,.role,.credit{font-size:12px;letter-spacing:.17em;text-transform:uppercase}
+.brand{font-weight:bold}
+.role{color:#fff}
+.copy{padding:clamp(26px,6vh,64px) 0}
+h1{font:900 clamp(38px,6.9vw,112px)/.87 Arial,sans-serif;letter-spacing:-.065em;margin:18px 0 25px}
+h1 em{color:#fff;font-weight:900;font-style:normal}
+p{max-width:37ch;line-height:1.55;font-size:clamp(15px,1.4vw,20px);margin:0}
+
+
+.credit{line-height:1.6}
+@media(max-width:640px){.stage-photo{left:0;width:100%;object-position:53% 29%}.hero{min-height:100svh}.shade{background:linear-gradient(0deg,#060810f5 0%,#060810bc 40%,#06081028 77%,#060810a0)}h1{font-size:clamp(32px,8.1vw,57px)}.copy{margin-top:auto}.credit{font-size:9px}.role{font-size:10px}}
+button{background:#090b1288;color:white;border:1px solid #ffffff80;border-radius:24px;padding:9px 15px;cursor:pointer}button:focus-visible{outline:2px solid white;outline-offset:3px}
+
+h1{font-family:"PP Radio Grotesk","Helvetica Neue","Segoe UI",system-ui,sans-serif;font-weight:200;font-size:clamp(50px,9.6vw,146px);line-height:.86;letter-spacing:-.045em;color:#fff}
+h1 span,h1 strong{display:block}
+h1 .welcome{font-size:clamp(13px,1.35vw,20px);line-height:1.4;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1em;font-weight:500}
+h1 .bakes{text-transform:uppercase;font-weight:200}
+h1 strong{text-transform:uppercase;font-weight:900}
+@media(max-width:640px){h1{font-size:clamp(38px,10.7vw,68px)}}
+
+.brand{display:block;font-family:"PP Radio Grotesk","Helvetica Neue","Segoe UI",system-ui,sans-serif;font-weight:900;font-size:clamp(24px,3vw,44px);letter-spacing:-.04em;text-transform:none;margin-bottom:9px}
+header .role{line-height:1.5}
+.copy p{max-width:52ch}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:23px}
+.actions button:first-child{background:#fff;color:#090b12;font-weight:700}
+dialog{width:min(640px,calc(100% - 36px));background:#10141c;color:#fff;border:1px solid #ffffff65;padding:26px}
+dialog::backdrop{background:#000b}
+dialog form{text-align:right}
+dialog video{width:100%;max-height:65vh}
+dialog a{color:white}
+.actions button{min-height:46px;padding:11px 19px;font-size:14px}.play-icon{margin-right:8px;font-size:12px}
+
+.stage-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  gap: clamp(32px, 6vw, 96px);
+  align-items: start;
+  padding: clamp(56px, 8vw, 128px) clamp(24px, 7vw, 112px);
+  background: #f5efe2;
+  color: #181612;
+}
+.stage-intro-label {
+  color: #795419;
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+.stage-intro > div {
+  border-top: 1px solid #b7a891;
+  padding-top: 20px;
+}
+.stage-intro h2 {
+  margin: .55em 0 .65em;
+  font-family: "PP Radio Grotesk", "Helvetica Neue", system-ui, sans-serif;
+  font-size: clamp(2rem, 3.8vw, 3.8rem);
+  line-height: 1.05;
+  letter-spacing: -.045em;
+}
+.stage-intro .stage-bio {
+  max-width: 36ch;
+  font-size: clamp(1.15rem, 1.7vw, 1.65rem);
+  line-height: 1.55;
+}
+.stage-intro .stage-statement {
+  margin-top: .63em;
+  max-width: 25ch;
+  font-family: Georgia, serif;
+  font-size: clamp(1.9rem, 3.15vw, 3.55rem);
+  line-height: 1.15;
+  letter-spacing: -.035em;
+}
+.stage-statement em { color: #795419; }
+@media (max-width: 720px) {
+  .stage-intro { grid-template-columns: 1fr; }
+}
+
+
+@media (min-width: 961px) {
+  .stage-intro {
+    grid-template-columns: minmax(0, 1fr) minmax(0, .85fr) minmax(0, 1fr);
+    gap: clamp(25px, 3.5vw, 55px);
+    align-items: center;
+  }
+  .stage-intro .stage-statement { font-size: clamp(1.8rem, 2.7vw, 3.25rem); }
+}
+.stage-intro .stage-portrait {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 55%;
+  border-radius: 3px;
+}
+@media (max-width: 960px) {
+  .stage-intro .stage-portrait {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-self: center;
+    width: min(100%, 350px);
+  }
+}
+
+.trust-banner {
+  background: #181612;
+  color: #f5efe2;
+  padding: 24px 0 30px;
+}
+.trust-banner-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-inline: clamp(24px, 7vw, 112px);
+}
+.trust-banner h2 {
+  margin: 0;
+  color: #f0cb76;
+  font: 700 .75rem/1.5 system-ui, sans-serif;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+.trust-banner button {
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 6px 12px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  font-size: .8rem;
+}
+.trust-window { overflow: hidden; margin-top: 20px; }
+.trust-track {
+  display: flex;
+  width: max-content;
+  animation: trust-scroll 34s linear infinite;
+}
+.trust-group {
+  display: flex;
+  flex: none;
+  justify-content: space-around;
+  align-items: center;
+  gap: clamp(32px, 6vw, 88px);
+  min-width: 100vw;
+  margin: 0;
+  padding: 0 clamp(16px, 3vw, 44px);
+  list-style: none;
+  box-sizing: border-box;
+  font-size: clamp(1.4rem, 2.3vw, 2.3rem);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.trust-banner[data-paused] .trust-track { animation-play-state: paused; }
+@keyframes trust-scroll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .trust-banner button, .trust-group[aria-hidden] { display: none; }
+  .trust-track { animation: none; width: auto; }
+  .trust-group { flex-wrap: wrap; row-gap: 14px; min-width: 0; width: 100%; }
+}
+
+
+
+
+
+
+.conference-spotlight{position:relative;isolation:isolate;display:grid;align-content:start;min-height:clamp(510px,53vw,760px);padding:clamp(30px,6vw,90px) clamp(20px,7vw,112px);background:#151318;color:white;font-family:"PP Radio Grotesk","Helvetica Neue",system-ui,sans-serif}
+.spotlight-backdrop,.conference-spotlight::before{position:absolute;inset:0;width:100%;height:100%}
+.spotlight-backdrop{z-index:-2;object-fit:cover;object-position:70% center}
+.conference-spotlight::before{content:"";z-index:-1;background:linear-gradient(90deg,#151318fa,#151318d6 34%,#15131833 72%),linear-gradient(180deg,#15131878,transparent 70%)}
+.spotlight-copy{max-width:490px}
+.spotlight-label{color:#f0cb76;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.spotlight-copy h2{margin:.24em 0 .38em;font-size:clamp(2.2rem,5vw,5.4rem);line-height:1;letter-spacing:-.055em}
+.spotlight-description{line-height:1.65}
+.spotlight-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:24px}
+.spotlight-actions button,.spotlight-pause{cursor:pointer;font:inherit;border:1px solid currentColor;border-radius:999px;padding:10px 16px;background:#151318;color:white}
+.spotlight-actions .spotlight-primary{background:white;color:#151318;font-weight:700}
+.spotlight-pause{position:absolute;bottom:20px;right:20px}
+#spotlight-dialog{width:min(94vw,1050px);max-width:94vw;background:#151318;color:white}
+#spotlight-dialog iframe,#spotlight-dialog video{display:block;width:100%;aspect-ratio:16/9;border:0;background:black}
+#spotlight-dialog h2{font-size:clamp(1.2rem,3vw,2rem)}
+@media(max-width:700px){
+.conference-spotlight{min-height:0;padding-top:clamp(210px,60vw,390px)}
+.spotlight-backdrop,.conference-spotlight::before{height:clamp(230px,67vw,420px)}
+.conference-spotlight::before{background:linear-gradient(0deg,#151318,transparent 70%)}
+.spotlight-pause{top:16px;bottom:auto}
+}
+
+.stage-booking-content {
+  font-family: "PP Radio Grotesk", "Helvetica Neue", system-ui, sans-serif;
+  background: #f5efe2;
+  color: #181612;
+}
+.stage-booking-content > section { padding: clamp(44px, 7vw, 102px) clamp(24px, 7vw, 112px); }
+.stage-booking-content h2 { margin: 0 0 .65em; font-size: clamp(2rem, 5vw, 4.6rem); line-height: 1; letter-spacing: -.05em; }
+.stage-format-grid, .stage-quote-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.stage-format-grid { border-bottom: 1px solid #bfaf97; }
+.stage-format-grid article { border-top: 1px solid #bfaf97; padding: clamp(20px, 4vw, 48px) clamp(16px, 3vw, 42px) clamp(20px, 4vw, 48px) 0; }
+.stage-format-grid article:nth-child(even) { border-left: 1px solid #bfaf97; padding-left: clamp(16px, 3vw, 42px); }
+.stage-format-grid h3 { margin: 0 0 .5em; font-size: clamp(1.35rem, 2.5vw, 2.35rem); letter-spacing: -.035em; line-height: 1.1; }
+.stage-format-grid p, .stage-quote-grid p { margin: 0; max-width: 48ch; line-height: 1.6; }
+.stage-booking-content .stage-numbers { background: #181612; color: #f5efe2; }
+.stage-numbers h2 { font-size: clamp(1.7rem, 3vw, 2.8rem); }
+.stage-numbers dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 0; }
+.stage-numbers dl > div { display: flex; flex-direction: column-reverse; justify-content: start; gap: .55rem; border-top: 1px solid #76674f; padding-top: 18px; }
+.stage-numbers dd { margin: 0; color: #f0cb76; font-size: clamp(2.5rem, 6vw, 5.6rem); font-weight: 750; letter-spacing: -.05em; line-height: 1; }
+.stage-quote-grid { gap: clamp(18px, 3vw, 42px); }
+.stage-quote-grid figure { margin: 0; padding: clamp(20px, 3vw, 42px); background: #eee4d0; }
+.stage-quote-grid blockquote { margin: 0 0 1.3rem; font-size: clamp(1.2rem, 2vw, 1.8rem); }
+.stage-quote-grid figcaption { font-size: .92rem; line-height: 1.5; }
+.stage-quote-grid figcaption strong { display: block; }
+.stage-booking-cta { margin-top: clamp(24px, 4vw, 52px); padding: 14px 22px; background: #181612; color: white; border: 0; border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer; }
+.stage-booking-cta:focus-visible { outline: 2px solid #795419; outline-offset: 4px; }
+@media (max-width: 680px) {
+  .stage-format-grid, .stage-quote-grid, .stage-numbers dl { grid-template-columns: 1fr; }
+  .stage-format-grid article:nth-child(even) { border-left: 0; padding-left: 0; }
+}
+
+.stage-format-grid{gap:12px;border:0;align-items:start}
+.stage-format-card{background:#181612;color:#f5efe2}
+.stage-format-card summary{list-style:none;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:end;justify-content:space-between;gap:12px;min-height:clamp(220px,29vw,380px);padding:clamp(20px,3vw,38px);cursor:pointer}
+.stage-format-card summary::-webkit-details-marker{display:none}
+.stage-format-card summary img,.stage-format-card summary::before{position:absolute;inset:0;width:100%;height:100%}
+.stage-format-card summary img{object-fit:cover;object-position:50% 33%;z-index:-2;transition:transform .45s ease}
+.stage-format-card summary::before{content:"";z-index:-1;background:linear-gradient(0deg,#181612f5 4%,#1816128f 35%,transparent 78%)}
+.stage-format-card summary:hover img,.stage-format-card[open] img{transform:scale(1.05)}
+.stage-format-card summary > span:first-of-type{font-size:clamp(1.45rem,3vw,3rem);line-height:1.08;letter-spacing:-.035em;font-weight:750}
+.stage-format-icon{display:grid;place-items:center;flex:0 0 42px;height:42px;border:1px solid currentColor;border-radius:50%;font-size:1.4rem}
+.stage-format-icon::before{content:"+"}
+.stage-format-card[open] .stage-format-icon::before{content:"−"}
+.stage-format-card p{padding:20px clamp(20px,3vw,38px) 26px}
+.stage-booking-content .stage-numbers{background:radial-gradient(ellipse at 82% 0%,#523628,#181612 70%)}
+.stage-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.stage-quote-grid.is-rotating{grid-template-columns:1fr}
+.stage-quote-grid.is-rotating figure{grid-area:1/1;visibility:hidden;background:linear-gradient(115deg,#181612,#392820);color:#f5efe2}
+.stage-quote-grid.is-rotating figure.is-active{visibility:visible;animation:stage-quote-enter .35s ease both}
+.stage-quote-grid.is-rotating figcaption strong{color:#f0cb76}
+.stage-carousel-controls{display:flex;gap:8px;margin-top:14px}
+.stage-carousel-controls[hidden]{display:none}
+.stage-carousel-controls button{font:inherit;background:transparent;color:inherit;border:1px solid #795419;border-radius:999px;padding:8px 14px;cursor:pointer}
+@keyframes stage-quote-enter{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){
+ .stage-format-card summary img{transition:none}
+ .stage-quote-grid.is-rotating figure.is-active{animation:none}
+}
+
+.stage-booking-content .stage-formats {
+  background: #f5efe2 url("./assets/65349d04e2121859d032.png") center top / min(100%, 1180px) auto no-repeat;
+}
+@media (max-width: 680px) {
+  .stage-booking-content .stage-formats { background-size: 680px auto; }
+}
+
+.stage-booking-content .stage-close{text-align:center;background:#eaddc2;border-top:1px solid #cdbb98}
+.stage-booking-content .stage-close h2{max-width:13ch;margin:0 auto;font-size:clamp(2.8rem,8vw,7rem);text-wrap:balance}
+.stage-close h2 span{color:#795419}
+.stage-site-footer{display:grid;grid-template-columns:2fr 1fr 1fr;align-items:start;gap:32px;padding:clamp(38px,6vw,90px) clamp(24px,7vw,112px);background:#181612;color:#f5efe2}
+.stage-site-footer strong{display:block;font-size:clamp(2rem,4vw,4rem);line-height:1;letter-spacing:-.04em}
+.stage-site-footer p{line-height:1.55}
+.stage-site-footer h2{margin:0 0 14px;color:#f0cb76;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+.stage-site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.stage-site-footer a,.stage-site-footer button{color:inherit;text-underline-offset:.22em;overflow-wrap:anywhere}
+.stage-site-footer button{background:none;border:0;padding:0;font:inherit;text-decoration:underline;cursor:pointer;text-align:left}
+@media(max-width:700px){.stage-site-footer{grid-template-columns:1fr 1fr}.stage-footer-brand{grid-column:1/-1}}
+@media(max-width:380px){.stage-site-footer{grid-template-columns:1fr}}
+
+.stage-booking-content .stage-close {
+  position:relative; isolation:isolate; overflow:hidden; text-align:left;
+  display:grid; align-items:end; min-height:clamp(410px,44vw,640px);
+  background:#151318; color:#f5efe2; border:0;
+}
+.stage-close-photo,.stage-close::after{position:absolute;inset:0;width:100%;height:100%}
+.stage-close-photo{z-index:-2;object-fit:cover;object-position:70% 30%;transition:transform .6s ease}
+.stage-close::after{content:"";z-index:-1;background:linear-gradient(90deg,#151318fa,#151318bf 45%,#15131815 88%),linear-gradient(0deg,#151318c9,transparent 66%)}
+.stage-booking-content .stage-close h2{max-width:16ch;margin:0;font-size:clamp(2.65rem,6vw,6rem);text-wrap:initial}
+.stage-close h2 span{color:#f0cb76}
+.stage-close-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.stage-close .stage-booking-cta,.stage-close-work{margin:0;padding:13px 19px;border:1px solid #f0cb76;border-radius:999px;background:#f0cb76;color:#181612;font:inherit;font-weight:700;cursor:pointer;transition:background .2s ease,color .2s ease}
+.stage-close-work{border-color:#f5efe2;background:#1513189e;color:#f5efe2}
+.stage-close button:hover{background:#fff;color:#181612}
+.stage-close button:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.stage-close:focus-within .stage-close-photo,.stage-close:hover .stage-close-photo{transform:scale(1.035)}
+@media(max-width:680px){
+  .stage-booking-content .stage-close{padding-top:clamp(180px,55vw,360px)}
+  .stage-close-photo,.stage-close::after{height:clamp(230px,72vw,430px)}
+  .stage-close::after{background:linear-gradient(0deg,#151318 5%,transparent 85%)}
+}
+@media(prefers-reduced-motion:reduce){.stage-close-photo,.stage-close button{transition:none}.stage-close:hover .stage-close-photo,.stage-close:focus-within .stage-close-photo{transform:none}}
+
+.stage-close-photo{object-fit:contain;object-position:85% center}
+.stage-close::after{background:linear-gradient(90deg,#151318f5 0%,#151318a0 46%,transparent 76%)}
+@media(max-width:680px){
+  .stage-booking-content .stage-close{padding-top:clamp(120px,36vw,230px)}
+  .stage-close-photo{height:auto;object-position:center top}
+  .stage-close::after{height:clamp(175px,53vw,320px);background:linear-gradient(0deg,#151318,transparent 75%)}
+}
+
+.hero .actions > a{display:inline-flex;align-items:center;min-height:46px;padding:11px 19px;border:1px solid white;border-radius:999px;background:#fff;color:#181612;font-size:14px;font-weight:700;text-decoration:none}
+.stage-close .stage-booking-cta{display:inline-block;text-decoration:none}
+.stage-close .stage-booking-cta:hover{background:#fff;color:#181612}
+
+.stage-top-contact{border:1px solid currentColor;border-radius:999px;color:inherit;padding:8px 15px;text-decoration:none;flex:none}
+.spotlight-booking{background:#181612;border-top:1px solid #5d4d38;text-align:right;padding:16px clamp(20px,7vw,112px)}
+.spotlight-booking a{color:#f0cb76;font-weight:750;text-underline-offset:.25em}
+.booking-globe{border:1px solid #795419;background:radial-gradient(circle at 32% 26%,#ffffff10,#32220c82 90%),url("./assets/84060a95180df45fabd4.png") 0 center/72px 38px repeat-x,#2c2015;animation:globe-spin 14s linear infinite}
+@keyframes globe-spin{to{background-position:center,-72px center,center}}
+.stage-worldwide{display:flex;align-items:center;gap:14px;margin-top:24px;padding-top:20px;border-top:1px solid #bfaf97}
+.stage-worldwide p{margin:0;font-weight:700}
+.stage-worldwide .booking-globe{display:block;width:36px;height:36px;flex:0 0 36px;border-radius:50%}
+@media(prefers-reduced-motion:reduce){.stage-worldwide .booking-globe{animation:none}}
+
+.hero-reel{position:absolute;inset-inline-end:clamp(24px,7vw,112px);top:50%;transform:translateY(-50%);display:grid;justify-items:center;gap:10px;padding:10px;border:0;background:transparent;color:white;font:inherit;font-weight:750;text-shadow:0 1px 6px #111;cursor:pointer}
+.hero-reel-icon{display:grid;place-items:center;width:clamp(70px,8vw,110px);aspect-ratio:1;padding-left:.15em;border:1px solid #fff;border-radius:50%;background:#181612bf;font-size:1.55rem;transition:background .2s,color .2s}
+.hero-reel:hover .hero-reel-icon,.hero-reel:focus-visible .hero-reel-icon{background:#f0cb76;color:#181612;text-shadow:none}
+.hero-reel:focus-visible{outline:2px solid #f0cb76;outline-offset:4px;border-radius:8px}
+@media(max-width:900px){.hero-reel{position:relative;top:auto;inset-inline-end:auto;transform:none;align-self:flex-end;display:flex;align-items:center;margin:0 0 16px}.hero-reel-icon{width:54px;font-size:1rem}}
+@media(prefers-reduced-motion:reduce){.hero-reel-icon{transition:none}}
+
+#stage-booking-preview{box-sizing:border-box;width:min(96vw,1280px);max-width:none;padding:0;background:#181612;color:white}
+#stage-booking-preview > form{padding:10px;margin:0}
+#stage-booking-preview iframe{display:block;width:100%;height:min(80dvh,900px);border:0;background:#f5efe2}
+</style>
+</head>
+<body>
+<main class="hero" id="stage-home">
+<video class="stage-photo" muted playsinline loop preload="metadata" poster="./assets/4292d19237be1080ae7d.jpg" aria-hidden="true"><source src="./assets/a243b2cd5f5b9b2de211.mp4" type="video/mp4"></video>
+<div class="shade" aria-hidden="true"></div>
+<header><div><span class="brand">Femi Bakes</span><div class="role">Conference Host &amp; Moderator</div></div><a class="stage-top-contact" href="./Femi-Stage-Booking.html">Contact</a></header>
+<section class="copy" aria-labelledby="headline">
+<h1 id="headline"><span class="welcome">WELCOME TO</span><span class="bakes">The Baked</span><strong>Experience</strong></h1>
+<p>Where the right people, the right stories and the right questions come together to give your audience something to think about, a reason to care, a next step to take and a moment worth remembering.</p>
+<div class="actions" aria-label="Explore Femi Stage">
+<a href="./Femi-Stage-Booking.html">Book Femi Bakes</a>
+</div>
+</section>
+<button type="button" class="hero-reel" aria-haspopup="dialog" aria-controls="spotlight-dialog">
+  <span class="hero-reel-icon" aria-hidden="true">▶</span>
+  <span>Watch Femi in action</span>
+</button>
+<footer><span class="credit">Award-winning voice performer and live broadcaster<br>TVC Communications</span><button type="button" id="motion-control">Play motion</button></footer>
+</main>
+<section class="stage-intro" aria-labelledby="stage-intro-title">
+  <div>
+    <p class="stage-intro-label">Who I am</p>
+    <h2 id="stage-intro-title">Femi Bakes</h2>
+    <p class="stage-bio">An award-winning broadcast journalist, storyteller and voice performer, Femi Bakes brings the instincts of live radio, the discipline of a strategist and a commanding stage presence to high-stakes conferences, panels and interviews.</p>
+  </div>
+  <img class="stage-portrait" src="./assets/e62b4d4a5f5da4a55975.png" alt="Femi Bakes on stage under blue lights, microphone in hand" loading="lazy">
+  <div class="stage-approach">
+    <p class="stage-intro-label">On stage</p>
+    <p class="stage-statement">I make your stage look <em>effortless</em>: sessions that run to the minute, speakers who rise to the moment, and an audience that walks out carrying your message.</p>
+  </div>
+</section>
+<section class="trust-banner" aria-labelledby="trust-title">
+  <div class="trust-banner-header">
+    <h2 id="trust-title">Selected broadcast &amp; voice credits</h2>
+    <button type="button" id="trust-toggle" aria-controls="trust-track">Pause</button>
+  </div>
+  <div class="trust-window">
+    <div class="trust-track" id="trust-track">
+      <ul class="trust-group">
+        <li>QuickBooks</li>
+        <li>Coca-Cola</li>
+        <li>GTBank</li>
+        <li>BBC Sounds</li>
+        <li>Spotify</li>
+        <li>DStv</li>
+      </ul>
+      <ul class="trust-group" aria-hidden="true">
+        <li>QuickBooks</li>
+        <li>Coca-Cola</li>
+        <li>GTBank</li>
+        <li>BBC Sounds</li>
+        <li>Spotify</li>
+        <li>DStv</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<script>
+  (() => {
+    const toggle = document.getElementById('trust-toggle');
+    const banner = toggle.closest('.trust-banner');
+    toggle.addEventListener('click', () => {
+      const paused = banner.toggleAttribute('data-paused');
+      toggle.textContent = paused ? 'Resume' : 'Pause';
+    });
+  })();
+</script>
+<section class="conference-spotlight" aria-labelledby="spotlight-title">
+  <video class="spotlight-backdrop" aria-hidden="true" muted loop playsinline preload="none" poster="./assets/1034772d94eec28f44cf.jpg" data-motion="./assets/888943e35457ef1e4388.mp4"></video>
+  <div class="spotlight-copy">
+    <p class="spotlight-label">Conference spotlight</p>
+    <h2 id="spotlight-title">Next Conference 2026</h2>
+    <p class="spotlight-description">Hosted Next Conference 2026 from opening to close, introducing speakers, guiding transitions and keeping the programme on schedule. Created live audience segments between sessions to bring attendees into the programme and carry the room’s energy from one speaker to the next.</p>
+    <div class="spotlight-actions">
+      <button class="spotlight-primary" type="button">▶ Watch Next Conference highlights</button>
+      <button class="spotlight-secondary" type="button">See Femi in action</button>
+    </div>
+  </div>
+  <button class="spotlight-pause" type="button" hidden>Pause backdrop</button>
+</section>
+<div class="spotlight-booking">
+  <a href="./Femi-Stage-Booking.html">Book Femi Bakes <span aria-hidden="true">→</span></a>
+</div>
+
+<div class="stage-booking-content">
+  <section class="stage-formats" aria-labelledby="stage-formats-title">
+    <h2 id="stage-formats-title">What you can book me for</h2>
+    <div class="stage-format-grid">
+      <details class="stage-format-card">
+        <summary>
+          <img src="./assets/89f659527a8f749fde26.jpg" alt="" loading="lazy" style="object-position: 50% 21%">
+          <span>Conferences, Summits &amp; Panels</span><span class="stage-format-icon" aria-hidden="true"></span>
+        </summary>
+        <p>Hosting and moderation for business and economic summits, industry conferences, panel discussions and live interviews.</p>
+      </details>
+      <details class="stage-format-card">
+        <summary>
+          <img src="./assets/3892f288b14a21a62f0c.jpg" alt="" loading="lazy" style="object-position: 50% 33%">
+          <span>Corporate &amp; Executive Events</span><span class="stage-format-icon" aria-hidden="true"></span>
+        </summary>
+        <p>Hosting for AGMs, corporate retreats and leadership gatherings, with clear handovers and a programme that stays on pace.</p>
+      </details>
+      <details class="stage-format-card">
+        <summary>
+          <img src="./assets/2c2e0ee28a62e85a42ed.jpg" alt="" loading="lazy">
+          <span>Launches &amp; Brand Events</span><span class="stage-format-icon" aria-hidden="true"></span>
+        </summary>
+        <p>Hosting for book, product and brand launches, from the opening introduction to the reveal and audience Q&amp;A.</p>
+      </details>
+      <details class="stage-format-card">
+        <summary>
+          <img src="./assets/0ba614e8fc14242fa5c9.jpg" alt="" loading="lazy" style="object-position: 50% 33%">
+          <span>Awards, Galas &amp; Celebrations</span><span class="stage-format-icon" aria-hidden="true"></span>
+        </summary>
+        <p>Hosting for fundraising galas, awards ceremonies, corporate end-of-year parties and private milestone celebrations.</p>
+      </details>
+    </div>
+    <div class="stage-worldwide">
+      <span class="booking-globe" aria-hidden="true"></span>
+      <p>Based in Lagos <span aria-hidden="true">·</span> Available worldwide</p>
+    </div>
+  </section>
+  <section class="stage-numbers" aria-labelledby="stage-numbers-title">
+    <h2 id="stage-numbers-title">By the numbers</h2>
+    <dl>
+      <div><dt>Attendees at a single event hosted</dt><dd><span class="stage-counter" aria-hidden="true">1,500+</span><span class="stage-sr-only">1,500+</span></dd></div>
+      <div><dt>Hours live on Max FM each week</dt><dd><span class="stage-counter" aria-hidden="true">25</span><span class="stage-sr-only">25</span></dd></div>
+      <div><dt>Years behind the microphone</dt><dd><span class="stage-counter" aria-hidden="true">6+</span><span class="stage-sr-only">6+</span></dd></div>
+    </dl>
+  </section>
+  <section aria-labelledby="stage-testimonials-title">
+    <h2 id="stage-testimonials-title">Testimonials</h2>
+    <div class="stage-quote-grid">
+      <figure>
+        <blockquote><p>“He has the voice, the presence, the humour and he knows how to carry and engage a crowd.”</p></blockquote>
+        <figcaption><strong>Precious Eniayekan</strong>Group Head of Marketing, Slot Systems Limited</figcaption>
+      </figure>
+      <figure>
+        <blockquote><p>“His hosting was a masterclass in engagement — energetic, inspiring and truly uplifting.”</p></blockquote>
+        <figcaption><strong>Pastor Tola Odutola</strong>Convener, Maximize Your Potential</figcaption>
+      </figure>
+    </div>
+    <div class="stage-carousel-controls" hidden>
+      <button type="button" aria-label="Previous testimonial">←</button>
+      <button type="button" aria-label="Next testimonial">→</button>
+      <button type="button">Pause</button>
+    </div>
+  </section>
+  <section class="stage-close" aria-labelledby="stage-close-title">
+    <img class="stage-close-photo" src="./assets/84060a95180df45fabd4.png" alt="" loading="lazy">
+    <div class="stage-close-copy">
+      <h2 id="stage-close-title">Your event deserves the <span>Baked Experience.</span></h2>
+      <div class="stage-close-actions">
+        <a href="./Femi-Stage-Booking.html" class="stage-booking-cta">Check availability <span aria-hidden="true">→</span></a>
+        <button type="button" class="stage-close-work">See the work <span aria-hidden="true">▶</span></button>
+      </div>
+    </div>
+  </section>
+</div>
+<footer class="stage-site-footer">
+  <div class="stage-footer-brand">
+    <strong>Femi Bakes</strong>
+    <p>Conference Host &amp; Moderator</p>
+  </div>
+  <nav aria-label="Footer navigation">
+    <h2>Explore</h2>
+    <ul>
+      <li><a href="#stage-home">Home</a></li>
+      <li><a href="#stage-intro-title">About</a></li>
+      <li><a href="https://femibakes.com/voice/">Voice work</a></li>
+      <li><a href="./Femi-Stage-Booking.html">Contact</a></li>
+    </ul>
+  </nav>
+  <nav aria-label="Connect with Femi Bakes">
+    <h2>Connect</h2>
+    <ul>
+      <li><a href="./Femi-Stage-Booking.html">Booking &amp; enquiries</a></li>
+      <li><a href="https://www.linkedin.com/in/femi-olugbade/">LinkedIn</a></li>
+      <li><a href="https://www.instagram.com/femibakes/">Instagram</a></li>
+      <li><a href="mailto:femi@femibakes.com">femi@femibakes.com</a></li>
+    </ul>
+  </nav>
+</footer>
+<dialog id="spotlight-dialog" aria-labelledby="spotlight-dialog-title">
+  <form method="dialog"><button autofocus>Close</button></form>
+  <h2 id="spotlight-dialog-title"></h2>
+  <div class="spotlight-screen"></div>
+</dialog>
+<template id="spotlight-highlights">
+  <video controls playsinline src="./assets/1e767fe81d42ab145305.mp4" aria-label="Next Conference 2026 highlights"></video>
+</template>
+<template id="spotlight-clip">
+  <video controls playsinline src="./assets/482c5db9e4ea47438cf1.mp4" aria-label="Femi Bakes hosting Next Conference 2026"></video>
+</template>
+<script>
+(() => {
+  const section = document.querySelector('.conference-spotlight');
+  const backdrop = section.querySelector('video');
+  const toggle = section.querySelector('.spotlight-pause');
+  const dialog = document.getElementById('spotlight-dialog');
+  const title = dialog.querySelector('h2');
+  const screen = dialog.querySelector('.spotlight-screen');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let visible = false;
+  let paused = false;
+
+  function updateBackdrop() {
+    if (!visible || paused || motion.matches || dialog.open) {
+      backdrop.pause();
+      return;
+    }
+    if (!backdrop.src) backdrop.src = backdrop.dataset.motion;
+    backdrop.play().catch(() => { toggle.textContent = 'Play backdrop'; });
+  }
+  backdrop.addEventListener('playing', () => {
+    toggle.hidden = false;
+    toggle.textContent = 'Pause backdrop';
+  });
+  toggle.addEventListener('click', () => {
+    paused = !backdrop.paused;
+    toggle.textContent = paused ? 'Play backdrop' : 'Pause backdrop';
+    updateBackdrop();
+  });
+  motion.addEventListener('change', () => {
+    toggle.hidden = motion.matches;
+    updateBackdrop();
+  });
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    updateBackdrop();
+  }).observe(section);
+
+  function openVideo(templateId, label) {
+    title.textContent = label;
+    screen.replaceChildren(document.getElementById(templateId).content.cloneNode(true));
+    dialog.showModal();
+    updateBackdrop();
+    screen.querySelector('video').play().catch(() => {});
+  }
+  function openHighlights() {
+    openVideo('spotlight-highlights', 'Next Conference 2026 highlights');
+  }
+  section.querySelector('.spotlight-primary').addEventListener('click', openHighlights);
+  document.querySelector('.hero-reel').addEventListener('click', openHighlights);
+  document.querySelector('.stage-close-work').addEventListener('click', openHighlights);
+  section.querySelector('.spotlight-secondary').addEventListener('click', () => {
+    openVideo('spotlight-clip', 'Femi Bakes in action');
+  });
+  dialog.addEventListener('close', () => {
+    screen.replaceChildren();
+    updateBackdrop();
+  });
+})();
+</script>
+<script>
+const film = document.querySelector('video');
+const control = document.querySelector('#motion-control');
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+function syncControl() {
+  control.textContent = film.paused ? 'Play motion' : 'Pause motion';
+}
+function playFilm() {
+  film.play().catch(syncControl);
+}
+film.addEventListener('play', syncControl);
+film.addEventListener('pause', syncControl);
+control.addEventListener('click', () => {
+  if (film.paused) playFilm();
+  else film.pause();
+});
+motion.addEventListener('change', event => {
+  if (event.matches) film.pause();
+});
+if (!motion.matches) playFilm();
+
+</script>
+<script>
+(() => {
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const numbers = document.querySelector('.stage-numbers');
+  if (!motion.matches && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      const counters = [...numbers.querySelectorAll('.stage-counter')].map(el => ({
+        el, end: Number(el.textContent.replace(/[^0-9]/g, '')), suffix: el.textContent.endsWith('+') ? '+' : ''
+      }));
+      const began = performance.now();
+      counters.forEach(({el}) => { el.textContent = '0'; });
+      function count(now) {
+        const progress = motion.matches ? 1 : Math.min((now - began) / 1050, 1);
+        const ease = 1 - (1 - progress) ** 3;
+        counters.forEach(({el, end, suffix}) => {
+          el.textContent = Math.floor(end * ease).toLocaleString('en') + (progress === 1 ? suffix : '');
+        });
+        if (progress < 1) requestAnimationFrame(count);
+      }
+      requestAnimationFrame(count);
+    }, {threshold: .15});
+    observer.observe(numbers);
+  }
+
+  const grid = document.querySelector('.stage-quote-grid');
+  const controls = document.querySelector('.stage-carousel-controls');
+  const quotes = [...grid.querySelectorAll('figure')];
+  const [previous, next, toggle] = controls.querySelectorAll('button');
+  let active = 0;
+  let paused = motion.matches;
+  let timer;
+  function show(index) {
+    active = (index + quotes.length) % quotes.length;
+    quotes.forEach((quote, i) => {
+      quote.classList.toggle('is-active', i === active);
+      quote.setAttribute('aria-hidden', String(i !== active));
+    });
+  }
+  function schedule() {
+    clearInterval(timer);
+    toggle.textContent = paused ? 'Play' : 'Pause';
+    if (!paused) timer = setInterval(() => show(active + 1), 7500);
+  }
+  function step(amount) {
+    show(active + amount);
+    schedule();
+  }
+  previous.addEventListener('click', () => step(-1));
+  next.addEventListener('click', () => step(1));
+  toggle.addEventListener('click', () => { paused = !paused; schedule(); });
+  motion.addEventListener('change', event => { if (event.matches) { paused = true; schedule(); } });
+  grid.classList.add('is-rotating');
+  controls.hidden = false;
+  show(0);
+  schedule();
+})();
+</script>
+
+
+</body>
+</html>
