@@ -66,6 +66,19 @@ main::before{animation:map-appear 1.35s ease-out both;opacity:.42}
 footer{font-size:.82rem}
 @media(max-width:540px){.booking-facts{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.booking-globe{animation:none}.direct-email::before{transform:none;transition:none}}
+
+/* Booking brief */
+form [hidden]{display:none!important}
+form .row{align-items:start}
+form .check{display:flex;align-items:center;gap:8px;font-size:.9rem;font-weight:400;margin-top:8px;min-height:30px}
+form .check input{width:18px;height:18px;margin:0;accent-color:#795419;padding:0}
+form .optional{font-weight:400;color:#5b4e3e}
+form .field-help{font-weight:400}
+form input,form select,form textarea{min-width:0;font-size:16px}
+form select{min-height:46px}
+form textarea{min-height:130px}
+form input:disabled{opacity:.6}
+@media(max-width:540px){form .row{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -73,41 +86,40 @@ footer{font-size:.82rem}
 <main>
   <section class="intro" aria-labelledby="booking-title">
     <h1 id="booking-title">Let’s talk about your event.</h1>
-    <p>Book Femi Bakes for conference hosting, panel moderation, live interviews and special events.</p>
+    <p>Share a few details to check Femi’s availability for hosting, moderation or event voiceover.</p>
     <p><a href="mailto:femi@femibakes.com">femi@femibakes.com</a></p>
     <p><a href="tel:+2349063498106">+234 906 349 8106</a>
       <span aria-hidden="true"> · </span><a href="https://wa.me/2349063498106" target="_blank" rel="noopener">WhatsApp</a></p>
     <img class="booking-portrait" src="./assets/femi-stage-portrait.png" alt="Femi Bakes hosting on stage">
   </section>
   <form action="https://formsubmit.co/iamfemiolugbade@gmail.com" method="post" id="booking-form">
-    <input type="hidden" name="_subject" value="New Femi Bakes stage enquiry">
-    <label>What do you need Femi for?
-      <select name="role" required>
-        <option value="">Select a role</option>
-        <option>Conference or event host / MC</option>
-        <option>Panel moderator</option>
-        <option>On-stage interviewer</option>
-        <option>Fireside chat moderator</option>
-        <option>Live backstage announcer (Voice of God)</option>
-        <option>Pre-recorded speaker profiles or event voiceover</option>
-        <option>Virtual or hybrid event moderator</option>
-        <option>A combination of roles</option>
-        <option>I’m not sure yet</option>
-      </select>
-    </label>
-    <div class="row">
-      <label>Your name <input name="name" autocomplete="name" required></label>
-      <label>Email <input type="email" name="email" autocomplete="email" required></label>
-    </div>
-    <label>Event name or organisation <input name="event" required></label>
-    <div class="row">
-      <label>Event date <input name="date" type="date"></label>
-      <label>Location or online <input name="location"></label>
-    </div>
-    <label>Tell me about your event <textarea name="details" rows="4" required placeholder="Share the format, audience and what you’d like them to take away."></textarea></label>
-    <button type="submit">Send enquiry →</button>
-    <p class="hint">Prefer email? <a href="mailto:femi@femibakes.com">Write to Femi directly</a>.</p>
-  </form>
+<input type="hidden" name="_subject" value="New Femi Bakes stage enquiry">
+<input type="hidden" name="_template" value="table">
+
+<div class="row">
+<label>Your name<input name="name" autocomplete="name" required></label>
+<label>Email address<input type="email" name="email" autocomplete="email" required></label>
+</div>
+<div class="row">
+<label>Event / organisation name<input name="event" required></label>
+<label>What kind of event is it?<select name="event-type" required><option value="">Select event type</option><option>Conference / summit</option><option>Awards ceremony</option><option>Product / brand launch</option><option>Company / internal event</option><option>Private celebration</option><option value="Other">Other — please specify</option></select></label>
+</div>
+<label id="fb-event-other" hidden>What kind of event?<input name="other-event-type" placeholder="For example: end-of-year party" disabled></label>
+<label>What would you like Femi to do?<select name="role" required><option value="">Select a role</option><option>Conference or event host / MC</option><option>Panel moderator</option><option>On-stage interviewer / fireside chat moderator</option><option>Live backstage announcer (Voice of God)</option><option>Pre-recorded event voiceover / speaker profiles</option><option>Virtual or hybrid event moderator</option><option>A combination of roles</option><option>I’m not sure yet</option></select></label>
+<div class="row">
+<div><label>Event date<input type="date" name="date" required></label><label class="check"><input type="checkbox" name="date-unconfirmed" value="Date not confirmed">Date not confirmed</label></div>
+<label>Where is it happening?<input name="location" required placeholder="City, country — or online"></label>
+</div>
+<div class="row">
+<label>Expected audience size<select name="audience" required><option value="">Select an estimate</option><option>Under 50</option><option>50–200</option><option>201–500</option><option>501–1,000</option><option>Over 1,000</option><option>Not sure yet</option></select></label>
+<label>How long would you need Femi?<select name="duration" required><option value="">Select duration</option><option>Short appearance (up to 1 hour)</option><option>Half day (up to 4 hours)</option><option>Full day (up to 8 hours)</option><option value="Multiple days">Multiple days</option><option value="Other">Other — please specify</option><option value="Not sure yet">Not sure yet</option></select></label>
+</div>
+<label id="fb-duration-extra" hidden><span>Tell us about the timing <span class="optional">(optional)</span></span><input name="timing-details" placeholder="For example: 2 hours, or two days from 10am–4pm" disabled></label>
+<label>Tell me a little about the event.<span class="hint field-help" id="fb-details-help">Who’s attending, what’s the occasion, and what would you like Femi to help you achieve? A few sentences are enough.</span><textarea name="details" aria-describedby="fb-details-help" required placeholder="We’re bringing 80 managers together to launch our new strategy. We’d like a host to keep the sessions engaging and moderate a leadership discussion."></textarea></label>
+<label><span>Phone / WhatsApp <span class="optional">(optional)</span></span><input type="tel" name="phone" autocomplete="tel" placeholder="Include country code"></label>
+<button type="submit" >Check availability</button>
+<p class="hint" role="status" aria-live="polite">Femi will respond within 48 hours. Your booking is confirmed separately.</p>
+</form>
   <div class="booking-facts">
     <details class="availability">
       <summary><span class="booking-globe" aria-hidden="true"></span> Available worldwide <span class="availability-cue" aria-hidden="true">+</span></summary>
@@ -147,5 +159,36 @@ if (location.protocol !== 'https:' && location.protocol !== 'http:') {
   form.addEventListener('submit', event => event.preventDefault());
 }
 </script>
+<script>
+(() => {
+  const form = document.getElementById('booking-form');
+  const eventType = form.elements['event-type'];
+  const duration = form.elements.duration;
+  const dateUnknown = form.elements['date-unconfirmed'];
+  function updateEventType() {
+    const visible = eventType.value === 'Other';
+    const field = document.getElementById('fb-event-other');
+    field.hidden = !visible;
+    field.querySelector('input').disabled = !visible;
+    field.querySelector('input').required = visible;
+  }
+  function updateDuration() {
+    const visible = ['Multiple days', 'Other', 'Not sure yet'].includes(duration.value);
+    const field = document.getElementById('fb-duration-extra');
+    field.hidden = !visible;
+    field.querySelector('input').disabled = !visible;
+  }
+  function updateDate() {
+    form.elements.date.disabled = dateUnknown.checked;
+    form.elements.date.required = !dateUnknown.checked;
+  }
+  eventType.addEventListener('change', updateEventType);
+  duration.addEventListener('change', updateDuration);
+  dateUnknown.addEventListener('change', updateDate);
+  form.addEventListener('reset', () => setTimeout(() => {updateEventType(); updateDuration(); updateDate();}, 0));
+  updateEventType(); updateDuration(); updateDate();
+})();
+</script>
 </body>
 </html>
+
