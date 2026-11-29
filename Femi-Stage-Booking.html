@@ -28,7 +28,7 @@ button{justify-self:start;border:0;border-radius:999px;background:#181612;color:
 @media(max-width:440px){.row{grid-template-columns:1fr}}
 
 main{position:relative;isolation:isolate}
-main::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("./assets/84060a95180df45fabd4.png") center top/100% auto no-repeat;filter:brightness(.45);opacity:.28;transition:background-position .5s ease}
+main::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url("./assets/gold-world-map.png") center top/100% auto no-repeat;filter:brightness(.45);opacity:.28;transition:background-position .5s ease}
 main:focus-within::before{background-position:center 18px}
 .booking-portrait{display:block;width:min(100%,320px);aspect-ratio:5/4;object-fit:cover;object-position:center 30%;border-radius:8px;margin-top:24px}
 @media(prefers-reduced-motion:reduce){main::before{transition:none}}
@@ -56,12 +56,12 @@ main::before{animation:map-appear 1.35s ease-out both;opacity:.42}
 .availability p{line-height:1.5;margin:12px 0 0}
 .response-time strong{display:block;margin-top:4px}
 .booking-globe,.booking-clock{width:36px;height:36px;border-radius:50%;flex:0 0 36px}
-.booking-globe{border:1px solid #795419;background:radial-gradient(circle at 32% 26%,#ffffff10,#32220c82 90%),url("./assets/84060a95180df45fabd4.png") 0 center/72px 38px repeat-x,#2c2015;animation:globe-spin 14s linear infinite}
+.booking-globe{border:1px solid #795419;background:radial-gradient(circle at 32% 26%,#ffffff10,#32220c82 90%),url("./assets/gold-world-map.png") 0 center/72px 38px repeat-x,#2c2015;animation:globe-spin 14s linear infinite}
 @keyframes globe-spin{to{background-position:center,-72px center,center}}
 .booking-clock{position:relative;border:1.5px solid #795419}
 .booking-clock::before{content:"";position:absolute;width:8px;height:11px;left:50%;top:50%;transform:translateY(-100%);border-left:1.5px solid #795419;border-bottom:1.5px solid #795419}
 .direct-email{position:relative;isolation:isolate;overflow:hidden}
-.direct-email::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#2b2119 9%,#2b211980 49%,transparent 84%),url("./assets/84060a95180df45fabd4.png") 95% center/min(75%,960px) auto no-repeat;transform:translate(var(--map-x,0px),var(--map-y,0px)) scale(1.06);transition:transform .5s ease}
+.direct-email::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#2b2119 9%,#2b211980 49%,transparent 84%),url("./assets/gold-world-map.png") 95% center/min(75%,960px) auto no-repeat;transform:translate(var(--map-x,0px),var(--map-y,0px)) scale(1.06);transition:transform .5s ease}
 .direct-email:hover::before,.direct-email:focus-within::before{filter:brightness(1.28)}
 footer{font-size:.82rem}
 @media(max-width:540px){.booking-facts{grid-template-columns:1fr}}
@@ -77,7 +77,7 @@ footer{font-size:.82rem}
     <p><a href="mailto:femi@femibakes.com">femi@femibakes.com</a></p>
     <p><a href="tel:+2349063498106">+234 906 349 8106</a>
       <span aria-hidden="true"> · </span><a href="https://wa.me/2349063498106" target="_blank" rel="noopener">WhatsApp</a></p>
-    <img class="booking-portrait" src="./assets/e62b4d4a5f5da4a55975.png" alt="Femi Bakes hosting on stage">
+    <img class="booking-portrait" src="./assets/femi-stage-portrait.png" alt="Femi Bakes hosting on stage">
   </section>
   <form action="https://formsubmit.co/femi@femibakes.com" method="post" id="booking-form">
     <input type="hidden" name="_subject" value="New Femi Bakes stage enquiry">
@@ -88,6 +88,9 @@ footer{font-size:.82rem}
         <option>Panel moderator</option>
         <option>On-stage interviewer</option>
         <option>Fireside chat moderator</option>
+        <option>Live backstage announcer (Voice of God)</option>
+        <option>Pre-recorded speaker profiles or event voiceover</option>
+        <option>Virtual or hybrid event moderator</option>
         <option>A combination of roles</option>
         <option>I’m not sure yet</option>
       </select>

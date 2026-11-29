@@ -251,15 +251,24 @@ dialog a{color:white}
   .stage-format-grid article:nth-child(even) { border-left: 0; padding-left: 0; }
 }
 
-.stage-format-grid{gap:12px;border:0;align-items:start}
+.stage-format-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border:0;align-items:start}
+.stage-format-controls{display:none}
+@media(max-width:760px){
+  .stage-format-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:86%;overflow-x:auto;scroll-snap-type:x mandatory}
+  .stage-format-card{scroll-snap-align:start}
+  .stage-format-card:last-child{scroll-snap-align:end}
+  .stage-format-controls:not([hidden]){display:flex;justify-content:flex-end;gap:8px;margin-top:12px}
+  .stage-format-controls button{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:99px;padding:.5rem .85rem;cursor:pointer}
+  .stage-format-controls button:disabled{opacity:.45;cursor:default}
+}
 .stage-format-card{background:#181612;color:#f5efe2}
-.stage-format-card summary{list-style:none;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:end;justify-content:space-between;gap:12px;min-height:clamp(220px,29vw,380px);padding:clamp(20px,3vw,38px);cursor:pointer}
+.stage-format-card summary{list-style:none;position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:end;justify-content:space-between;gap:12px;min-height:clamp(180px,18vw,245px);padding:clamp(16px,2vw,26px);cursor:pointer}
 .stage-format-card summary::-webkit-details-marker{display:none}
 .stage-format-card summary img,.stage-format-card summary::before{position:absolute;inset:0;width:100%;height:100%}
 .stage-format-card summary img{object-fit:cover;object-position:50% 33%;z-index:-2;transition:transform .45s ease}
 .stage-format-card summary::before{content:"";z-index:-1;background:linear-gradient(0deg,#181612f5 4%,#1816128f 35%,transparent 78%)}
 .stage-format-card summary:hover img,.stage-format-card[open] img{transform:scale(1.05)}
-.stage-format-card summary > span:first-of-type{font-size:clamp(1.45rem,3vw,3rem);line-height:1.08;letter-spacing:-.035em;font-weight:750}
+.stage-format-card summary > span:first-of-type{font-size:clamp(1.1rem,2vw,1.85rem);line-height:1.12;letter-spacing:-.035em;font-weight:750}
 .stage-format-icon{display:grid;place-items:center;flex:0 0 42px;height:42px;border:1px solid currentColor;border-radius:50%;font-size:1.4rem}
 .stage-format-icon::before{content:"+"}
 .stage-format-card[open] .stage-format-icon::before{content:"−"}
@@ -280,7 +289,7 @@ dialog a{color:white}
 }
 
 .stage-booking-content .stage-formats {
-  background: #f5efe2 url("./assets/65349d04e2121859d032.png") center top / min(100%, 1180px) auto no-repeat;
+  background: #f5efe2 url("./assets/cream-world-map.png") center top / min(100%, 1180px) auto no-repeat;
 }
 @media (max-width: 680px) {
   .stage-booking-content .stage-formats { background-size: 680px auto; }
@@ -337,7 +346,7 @@ dialog a{color:white}
 .stage-top-contact{border:1px solid currentColor;border-radius:999px;color:inherit;padding:8px 15px;text-decoration:none;flex:none}
 .spotlight-booking{background:#181612;border-top:1px solid #5d4d38;text-align:right;padding:16px clamp(20px,7vw,112px)}
 .spotlight-booking a{color:#f0cb76;font-weight:750;text-underline-offset:.25em}
-.booking-globe{border:1px solid #795419;background:radial-gradient(circle at 32% 26%,#ffffff10,#32220c82 90%),url("./assets/84060a95180df45fabd4.png") 0 center/72px 38px repeat-x,#2c2015;animation:globe-spin 14s linear infinite}
+.booking-globe{border:1px solid #795419;background:radial-gradient(circle at 32% 26%,#ffffff10,#32220c82 90%),url("./assets/gold-world-map.png") 0 center/72px 38px repeat-x,#2c2015;animation:globe-spin 14s linear infinite}
 @keyframes globe-spin{to{background-position:center,-72px center,center}}
 .stage-worldwide{display:flex;align-items:center;gap:14px;margin-top:24px;padding-top:20px;border-top:1px solid #bfaf97}
 .stage-worldwide p{margin:0;font-weight:700}
@@ -358,7 +367,7 @@ dialog a{color:white}
 </head>
 <body>
 <main class="hero" id="stage-home">
-<video class="stage-photo" muted playsinline loop preload="metadata" poster="./assets/4292d19237be1080ae7d.jpg" aria-hidden="true"><source src="./assets/a243b2cd5f5b9b2de211.mp4" type="video/mp4"></video>
+<video class="stage-photo" muted playsinline loop preload="metadata" poster="./assets/hero-poster.jpg" aria-hidden="true"><source src="./assets/hero-background.mp4" type="video/mp4"></video>
 <div class="shade" aria-hidden="true"></div>
 <header><div><span class="brand">Femi Bakes</span><div class="role">Conference Host &amp; Moderator</div></div><a class="stage-top-contact" href="./Femi-Stage-Booking.html">Contact</a></header>
 <section class="copy" aria-labelledby="headline">
@@ -380,7 +389,7 @@ dialog a{color:white}
     <h2 id="stage-intro-title">Femi Bakes</h2>
     <p class="stage-bio">An award-winning broadcast journalist, storyteller and voice performer, Femi Bakes brings the instincts of live radio, the discipline of a strategist and a commanding stage presence to high-stakes conferences, panels and interviews.</p>
   </div>
-  <img class="stage-portrait" src="./assets/e62b4d4a5f5da4a55975.png" alt="Femi Bakes on stage under blue lights, microphone in hand" loading="lazy">
+  <img class="stage-portrait" src="./assets/femi-stage-portrait.png" alt="Femi Bakes on stage under blue lights, microphone in hand" loading="lazy">
   <div class="stage-approach">
     <p class="stage-intro-label">On stage</p>
     <p class="stage-statement">I make your stage look <em>effortless</em>: sessions that run to the minute, speakers who rise to the moment, and an audience that walks out carrying your message.</p>
@@ -423,7 +432,7 @@ dialog a{color:white}
   })();
 </script>
 <section class="conference-spotlight" aria-labelledby="spotlight-title">
-  <video class="spotlight-backdrop" aria-hidden="true" muted loop playsinline preload="none" poster="./assets/1034772d94eec28f44cf.jpg" data-motion="./assets/888943e35457ef1e4388.mp4"></video>
+  <video class="spotlight-backdrop" aria-hidden="true" muted loop playsinline preload="none" poster="./assets/conference-poster.jpg" data-motion="./assets/conference-background.mp4"></video>
   <div class="spotlight-copy">
     <p class="spotlight-label">Conference spotlight</p>
     <h2 id="spotlight-title">Next Conference 2026</h2>
@@ -442,35 +451,53 @@ dialog a{color:white}
 <div class="stage-booking-content">
   <section class="stage-formats" aria-labelledby="stage-formats-title">
     <h2 id="stage-formats-title">What you can book me for</h2>
-    <div class="stage-format-grid">
+    <div class="stage-format-grid" id="stage-format-cards">
       <details class="stage-format-card">
         <summary>
-          <img src="./assets/89f659527a8f749fde26.jpg" alt="" loading="lazy" style="object-position: 50% 21%">
+          <img src="./assets/conferences-card.jpg" alt="" loading="lazy" style="object-position: 50% 21%">
           <span>Conferences, Summits &amp; Panels</span><span class="stage-format-icon" aria-hidden="true"></span>
         </summary>
         <p>Hosting and moderation for business and economic summits, industry conferences, panel discussions and live interviews.</p>
       </details>
       <details class="stage-format-card">
         <summary>
-          <img src="./assets/3892f288b14a21a62f0c.jpg" alt="" loading="lazy" style="object-position: 50% 33%">
+          <img src="./assets/executive-events-card.jpg" alt="" loading="lazy" style="object-position: 50% 33%">
           <span>Corporate &amp; Executive Events</span><span class="stage-format-icon" aria-hidden="true"></span>
         </summary>
         <p>Hosting for AGMs, corporate retreats and leadership gatherings, with clear handovers and a programme that stays on pace.</p>
       </details>
       <details class="stage-format-card">
         <summary>
-          <img src="./assets/2c2e0ee28a62e85a42ed.jpg" alt="" loading="lazy">
+          <img src="./assets/launches-glasses.jpg" alt="" loading="lazy" style="object-position: 50% 13%">
           <span>Launches &amp; Brand Events</span><span class="stage-format-icon" aria-hidden="true"></span>
         </summary>
         <p>Hosting for book, product and brand launches, from the opening introduction to the reveal and audience Q&amp;A.</p>
       </details>
       <details class="stage-format-card">
         <summary>
-          <img src="./assets/0ba614e8fc14242fa5c9.jpg" alt="" loading="lazy" style="object-position: 50% 33%">
+          <img src="./assets/awards-card.jpg" alt="" loading="lazy" style="object-position: 50% 33%">
           <span>Awards, Galas &amp; Celebrations</span><span class="stage-format-icon" aria-hidden="true"></span>
         </summary>
         <p>Hosting for fundraising galas, awards ceremonies, corporate end-of-year parties and private milestone celebrations.</p>
       </details>
+      <details class="stage-format-card">
+        <summary>
+          <img src="./assets/event-voiceovers-studio.jpg" alt="" loading="lazy" style="object-position: 0% 34%">
+          <span>Event Voiceovers &amp; Live Announcements</span><span class="stage-format-icon" aria-hidden="true"></span>
+        </summary>
+        <p>Live backstage announcing (Voice of God) for speaker entrances, awards and programme cues. Pre-recorded speaker profiles and introductions ready for playback.</p>
+      </details>
+      <details class="stage-format-card">
+        <summary>
+          <img src="./assets/virtual-moderation-suit.jpg" alt="" loading="lazy" style="object-position: 50% 24%">
+          <span>Virtual &amp; Hybrid Moderation</span><span class="stage-format-icon" aria-hidden="true"></span>
+        </summary>
+        <p>Moderation for virtual and hybrid conferences, panels and fireside chats, with live Q&amp;A that brings remote attendees into the conversation.</p>
+      </details>
+    </div>
+    <div class="stage-format-controls" hidden>
+      <button type="button" aria-controls="stage-format-cards">Previous</button>
+      <button type="button" aria-controls="stage-format-cards">Next</button>
     </div>
     <div class="stage-worldwide">
       <span class="booking-globe" aria-hidden="true"></span>
@@ -504,7 +531,7 @@ dialog a{color:white}
     </div>
   </section>
   <section class="stage-close" aria-labelledby="stage-close-title">
-    <img class="stage-close-photo" src="./assets/84060a95180df45fabd4.png" alt="" loading="lazy">
+    <img class="stage-close-photo" src="./assets/gold-world-map.png" alt="" loading="lazy">
     <div class="stage-close-copy">
       <h2 id="stage-close-title">Your event deserves the <span>Baked Experience.</span></h2>
       <div class="stage-close-actions">
@@ -544,10 +571,10 @@ dialog a{color:white}
   <div class="spotlight-screen"></div>
 </dialog>
 <template id="spotlight-highlights">
-  <video controls playsinline src="./assets/1e767fe81d42ab145305.mp4" aria-label="Next Conference 2026 highlights"></video>
+  <video controls playsinline src="./assets/next-conference-highlights.mp4" aria-label="Next Conference 2026 highlights"></video>
 </template>
 <template id="spotlight-clip">
-  <video controls playsinline src="./assets/482c5db9e4ea47438cf1.mp4" aria-label="Femi Bakes hosting Next Conference 2026"></video>
+  <video controls playsinline src="./assets/femi-hosting-clip.mp4" aria-label="Femi Bakes hosting Next Conference 2026"></video>
 </template>
 <script>
 (() => {
@@ -692,5 +719,29 @@ if (!motion.matches) playFilm();
 </script>
 
 
+<script>
+(() => {
+  const track = document.querySelector('#stage-format-cards');
+  const controls = document.querySelector('.stage-format-controls');
+  const [previous, next] = controls.querySelectorAll('button');
+  const cards = [...track.children];
+  const updateControls = () => {
+    previous.disabled = track.scrollLeft <= 1;
+    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
+  };
+  const move = direction => {
+    const step = cards[1].offsetLeft - cards[0].offsetLeft;
+    const target = Math.round(track.scrollLeft / step) + direction;
+    const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+    track.scrollTo({left: target * step, behavior});
+  };
+  previous.addEventListener('click', () => move(-1));
+  next.addEventListener('click', () => move(1));
+  track.addEventListener('scroll', updateControls, {passive: true});
+  window.addEventListener('resize', updateControls);
+  controls.hidden = false;
+  updateControls();
+})();
+</script>
 </body>
 </html>
