@@ -387,7 +387,7 @@ dialog a{color:white}
   <div>
     <p class="stage-intro-label">Who I am</p>
     <h2 id="stage-intro-title">Femi Bakes</h2>
-    <p class="stage-bio">An award-winning broadcast journalist, storyteller and voice performer, Femi Bakes brings the instincts of live radio, the discipline of a strategist and a commanding stage presence to high-stakes conferences, panels and interviews.</p>
+    <p class="stage-bio">A three-time SOVAS award winner and APVA Voice of the Year (2023), broadcast journalist and storyteller, Femi Bakes brings the instincts of live radio, the discipline of a strategist and a commanding stage presence to high-stakes conferences, panels and interviews.</p>
   </div>
   <img class="stage-portrait" src="./assets/femi-stage-portrait.png" alt="Femi Bakes on stage under blue lights, microphone in hand" loading="lazy">
   <div class="stage-approach">
@@ -438,7 +438,7 @@ dialog a{color:white}
     <h2 id="spotlight-title">Next Conference 2026</h2>
     <p class="spotlight-description">Hosted Next Conference 2026 from opening to close, introducing speakers, guiding transitions and keeping the programme on schedule. Created live audience segments between sessions to bring attendees into the programme and carry the room’s energy from one speaker to the next.</p>
     <div class="spotlight-actions">
-      <button class="spotlight-primary" type="button">▶ Watch Next Conference highlights</button>
+      <button class="spotlight-primary" type="button">▶ Watch the highlight reel</button>
       <button class="spotlight-secondary" type="button">See Femi in action</button>
     </div>
   </div>
@@ -571,7 +571,7 @@ dialog a{color:white}
   <div class="spotlight-screen"></div>
 </dialog>
 <template id="spotlight-highlights">
-  <video controls playsinline src="./assets/next-conference-highlights.mp4" aria-label="Next Conference 2026 highlights"></video>
+  <iframe src="https://www.youtube-nocookie.com/embed/v_-WK-FkIsc?autoplay=1&amp;rel=0&amp;modestbranding=1&amp;playsinline=1" title="Femi Bakes host highlight reel" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </template>
 <template id="spotlight-clip">
   <video controls playsinline src="./assets/femi-hosting-clip.mp4" aria-label="Femi Bakes hosting Next Conference 2026"></video>
@@ -617,13 +617,24 @@ dialog a{color:white}
   function openVideo(templateId, label) {
     title.textContent = label;
     screen.replaceChildren(document.getElementById(templateId).content.cloneNode(true));
-    dialog.showModal();
+    if (!dialog.open) dialog.showModal();
     updateBackdrop();
-    screen.querySelector('video').play().catch(() => {});
+    const clip = screen.querySelector('video');
+    if (clip) clip.play().catch(() => {});
   }
   function openHighlights() {
-    openVideo('spotlight-highlights', 'Next Conference 2026 highlights');
+    openVideo('spotlight-highlights', 'Femi Bakes: host highlight reel');
   }
+  // Click on the dark area outside the player closes it.
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  // Shareable link: femibakesstage.vercel.app/reel or /#reel opens the reel on arrival.
+  const reelLink = location.hash === '#reel' || /\/reel\/?$/.test(location.pathname);
+  if (reelLink) openHighlights();
+  window.addEventListener('hashchange', () => {
+    if (location.hash === '#reel') openHighlights();
+  });
   section.querySelector('.spotlight-primary').addEventListener('click', openHighlights);
   document.querySelector('.hero-reel').addEventListener('click', openHighlights);
   document.querySelector('.stage-close-work').addEventListener('click', openHighlights);
@@ -633,6 +644,7 @@ dialog a{color:white}
   dialog.addEventListener('close', () => {
     screen.replaceChildren();
     updateBackdrop();
+    if (location.hash === '#reel') history.replaceState(null, '', location.pathname + location.search);
   });
 })();
 </script>
